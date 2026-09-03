@@ -1,0 +1,22 @@
+{
+  "name": "YBL",
+  "short_name": "YBL",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/ybl/",
+  "scope": "/ybl/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/ybl/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/ybl/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
